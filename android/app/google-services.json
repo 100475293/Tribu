@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193749669547",
+    "project_id": "tribu-9a569",
+    "storage_bucket": "tribu-9a569.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193749669547:android:1c120b886fa70d0de509ee",
+        "android_client_info": {
+          "package_name": "com.example.tribu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCw6ryv_xXrdwDHBVcH8QgRPfXDhBRaapE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

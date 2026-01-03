@@ -1,0 +1,46 @@
+name: tribu
+description: Tribu app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Iconos
+  cupertino_icons: ^1.0.8
+  overlay_support: ^2.1.0        # Para los toasts tipo Sonner
+  
+  # 📊 Gráficos y Datos
+  fl_chart: ^0.70.2              # Gráficos de gastos
+  intl: ^0.20.2                  # Formatos de fecha y moneda
+  easy_localization: ^3.0.7      # Gestión de idiomas por JSON
+  provider: ^6.1.2               # Gestión de estado (Auth y Notifications)
+
+  # 🔥 Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.6.12
+
+  # 🔐 Proveedores de inicio de sesión e Integraciones
+  google_sign_in: ^6.2.1
+  sign_in_with_apple: ^6.1.2
+  table_calendar: ^3.2.0         # Calendario familiar
+  
+  # 🔔 Notificaciones y Permisos
+  flutter_local_notifications: ^17.2.1  # Notificaciones de sistema
+  permission_handler: ^11.3.1           # Gestión de permisos proactiva
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/              # Carpeta de imágenes general
+    - assets/translations/        # Archivos en.json y es.json
